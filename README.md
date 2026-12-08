@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="./icons/tile/ghostty-tile-original-dark.icns?raw=true"><img src="./icons/tile/previews/ghostty-tile-original-dark.png" alt="Original Dark" width="128" height="128"></a>
-  <a href="./icons/tile/ghostty-tile-original-light.icns?raw=true"><img src="./icons/tile/previews/ghostty-tile-original-light.png" alt="Original Light" width="128" height="128"></a>
 </p>
 
 Unofficial macOS app icons based on the [Ghostty logo](https://ghostty.org/ghostty-logo.svg).
